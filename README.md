@@ -55,16 +55,9 @@
 
 ## 🚀 Featured Projects
 
-### 01. AI-Based Cutting Tool Health Monitoring
 
-**Machine Learning | Predictive Maintenance | RUL Prediction**
 
-- Predicting Remaining Useful Life of cutting tools.
-- Monitoring Healthy, Warning and Critical conditions.
-- Analysing machine sensor and operational features.
-- Exploring predictive maintenance for manufacturing.
-
-### 02. Real-Time Emotion Detection
+### 01. Real-Time Emotion Detection
 
 **Python | Computer Vision | Deep Learning**
 
@@ -72,7 +65,7 @@
 - Processing facial expressions using computer vision.
 - Developing a real-time emotion recognition application.
 
-### 03. Lumina Smart Library Platform
+### 02. Lumina Smart Library Platform
 
 **Python | Flask | PostgreSQL | Docker | Kubernetes | Jenkins**
 
@@ -82,7 +75,7 @@
 
 [Explore Lumina Smart Library →](https://github.com/siddhidivate14-ship-it/lumina-smart-library-platform)
 
-### 04. Study Buddy
+### 03. Study Buddy
 
 **PHP | MySQL | Web Development**
 
@@ -92,20 +85,20 @@
 
 ---
 
-## 📊 GitHub Analytics
-
+---
 
 ## 📊 GitHub Analytics
 
 <p align="center">
-
-  [![GitHub Stats](https://github-readme-stats.vercel.app/api?username=siddhidivate14-ship-it&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/siddhidivate14-ship-it)
-
-  [![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=siddhidivate14-ship-it&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/siddhidivate14-ship-it?tab=repositories)
-
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=siddhidivate14-ship-it&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" width="48%" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=siddhidivate14-ship-it&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="48%" />
 </p>
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=siddhidivate14-ship-it&theme=tokyonight&hide_border=true)](https://github.com/siddhidivate14-ship-it)
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=siddhidivate14-ship-it&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" width="70%" />
+</p>
+
+---
 
 
 ---
