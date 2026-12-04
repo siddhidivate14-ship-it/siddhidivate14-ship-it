@@ -85,21 +85,17 @@
 
 ---
 
----
 
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=siddhidivate14-ship-it&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=siddhidivate14-ship-it&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="48%" />
+  <img src="./profile/stats.svg" width="48%" alt="GitHub Stats"/>
+  <img src="./profile/top-langs.svg" width="48%" alt="Top Languages"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=siddhidivate14-ship-it&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" width="70%" />
+  <img src="https://streak-stats.demolab.com?user=siddhidivate14-ship-it&theme=tokyonight&hide_border=true" width="70%" alt="GitHub Streak"/>
 </p>
-
----
-
 
 ---
 
