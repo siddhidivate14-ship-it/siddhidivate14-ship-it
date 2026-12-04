@@ -94,11 +94,19 @@
 
 ## 📊 GitHub Analytics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=siddhidivate14-ship-it&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=36BCF7)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=siddhidivate14-ship-it&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7)
+## 📊 GitHub Analytics
 
-![GitHub Streak](https://streak-stats.demolab.com?user=siddhidivate14-ship-it&theme=tokyonight&hide_border=true&background=0D1117&ring=36BCF7&fire=36BCF7&currStreakLabel=36BCF7)
+<p align="center">
+
+  [![GitHub Stats](https://github-readme-stats.vercel.app/api?username=siddhidivate14-ship-it&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/siddhidivate14-ship-it)
+
+  [![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=siddhidivate14-ship-it&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/siddhidivate14-ship-it?tab=repositories)
+
+</p>
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=siddhidivate14-ship-it&theme=tokyonight&hide_border=true)](https://github.com/siddhidivate14-ship-it)
+
 
 ---
 
@@ -125,11 +133,28 @@
 
 ## 🤝 Let's Connect!
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/siddhidivate14-ship-it)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/siddhi-divate-144405375/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail)](mailto:YOUR_EMAIL)
+## 🤝 Let's Connect!
 
+<p align="center">
+
+<a href="https://github.com/siddhidivate14-ship-it">
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+
+<a href="https://www.linkedin.com/in/siddhi-divate-144405375/">
+<img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+
+<a href="mailto:siddhidivate14@gmail.com">
+<img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+</a>
+
+</p>
+
+<p align="center">
 💬 Open to learning, collaboration, AI/ML projects and internship opportunities.
+</p>
+
 
 ---
 
