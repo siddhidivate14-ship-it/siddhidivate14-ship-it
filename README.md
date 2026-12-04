@@ -1,166 +1,140 @@
 # 👋 Hey, I'm Siddhi Divate!
 
-\<h3 align="center">AI & Data Science Student | Aspiring AI/ML Engineer | Python Developer\</h3>
+### AI & Data Science Student | Aspiring AI/ML Engineer | Python Developer
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=750&lines=Welcome+to+my+GitHub+Universe!;Artificial+Intelligence+%26+Machine+Learning;Turning+Data+Into+Intelligence;Building+Projects+That+Matter;Code.+Learn.+Build.+Innovate](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=23\&duration=3000\&pause=800\&color=36BCF7\&center=true\&vCenter=true\&width=750\&lines=Welcome+to+my+GitHub+Universe!;Artificial+Intelligence+%26+Machine+Learning;Turning+Data+Into+Intelligence;Building+Projects+That+Matter;Code.+Learn.+Build.+Innovate)." alt="Animated introduction" /> \</p>
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=750&lines=Welcome+to+my+GitHub+Universe!;Artificial+Intelligence+%26+Machine+Learning;Turning+Data+Into+Intelligence;Building+Projects+That+Matter;Code.+Learn.+Build.+Innovate.)
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=siddhidivate14-ship-it&label=PROFILE+VIEWS&color=0D8BFF&style=for-the-badge](https://komarev.com/ghpvc/?username=siddhidivate14-ship-it\&label=PROFILE+VIEWS\&color=0D8BFF\&style=for-the-badge)" alt="Profile views" />   \<img src="[https://img.shields.io/github/followers/siddhidivate14-ship-it?label=FOLLOWERS&style=for-the-badge&color=0077CC](https://img.shields.io/github/followers/siddhidivate14-ship-it?label=FOLLOWERS\&style=for-the-badge\&color=0077CC)" alt="Followers" /> \</p>
+![Profile Views](https://komarev.com/ghpvc/?username=siddhidivate14-ship-it&label=PROFILE+VIEWS&color=0D8BFF&style=for-the-badge)
+![Followers](https://img.shields.io/github/followers/siddhidivate14-ship-it?label=FOLLOWERS&style=for-the-badge&color=0077CC)
 
-\<p align="center">   \<a href="[https://github.com/siddhidivate14-ship-it](https://github.com/siddhidivate14-ship-it)">     \<img src="[https://img.shields.io/badge/GITHUB-Explore%20My%20Code-111827?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-Explore%20My%20Code-111827?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/siddhi-divate-144405375/](https://www.linkedin.com/in/siddhi-divate-144405375/)">     \<img src="[https://img.shields.io/badge/LINKEDIN-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-Connect-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto\:YOUR_EMAIL">     \<img src="[https://img.shields.io/badge/EMAIL-Contact%20Me-00A6D6?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-Contact%20Me-00A6D6?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
-
----
-
-## 🌌 ABOUT ME
-
-```python
-class SiddhiDivate:
-
-    def __init__(self):
-        self.name = "Siddhi Divate"
-        self.role = "AI & Data Science Student"
-        self.education = "B.Tech | AI & DS"
-        self.interests = [
-            "Artificial Intelligence",
-            "Machine Learning",
-            "Data Science",
-            "Computer Vision",
-            "Data Analytics"
-        ]
-        self.languages = ["Python", "Java", "R", "SQL"]
-        self.goal = "Build intelligent real-world solutions"
-
-    def say_hi(self):
-        print("Thanks for visiting my GitHub!")
-        
-me = SiddhiDivate()
-me.say_hi()
-```
-
-- 🎓 Pursuing B.Tech in Artificial Intelligence & Data Science.
-- 🤖 Passionate about AI, Machine Learning and intelligent systems.
-- 🐍 Exploring Python-based development and data science.
-- 📊 Interested in data analytics and visualization.
-- 🔬 Building projects that connect AI with real-world problems.
-- 🌱 Currently strengthening DSA, Python and ML fundamentals.
-- 🎯 Aspiring to become an AI/ML Engineer.
+[![GitHub](https://img.shields.io/badge/GITHUB-Explore%20My%20Code-111827?style=for-the-badge&logo=github)](https://github.com/siddhidivate14-ship-it)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/siddhi-divate-144405375/)
+[![Email](https://img.shields.io/badge/EMAIL-Contact%20Me-00A6D6?style=for-the-badge&logo=gmail)](mailto:YOUR_EMAIL)
 
 ---
 
-## ⚡ TECH ARSENAL
+## 🌌 About Me
 
-### Programming Languages
-
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,java,r,mysql,postgres](https://skillicons.dev/icons?i=python,java,r,mysql,postgres)" /> \</p>
-
-### AI, Data Science & Development
-
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=tensorflow,opencv,flask,git,github,vscode,linux,docker](https://skillicons.dev/icons?i=tensorflow,opencv,flask,git,github,vscode,linux,docker)" />
-\</p>
-
-### Data Analytics & Visualization
-
-\<p align="left">
-&#x20; \<img src="[https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge\&logo=tableau\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" />
-\</p>
+- 🎓 B.Tech Student in Artificial Intelligence & Data Science.
+- 🤖 Passionate about Artificial Intelligence and Machine Learning.
+- 🐍 Exploring Python and Data Science.
+- 📊 Interested in Data Analytics and Visualization.
+- 🔬 Building projects that solve real-world problems.
+- 🌱 Currently improving DSA, Python and ML fundamentals.
+- 🎯 Aspiring AI/ML Engineer.
 
 ---
 
-## 🚀 FEATURED PROJECTS
+## ⚡ My Tech Arsenal
 
-### 🔹 01. AI-Based Cutting Tool Health Monitoring
+**Programming Languages**
 
-**Machine Learning | Predictive Maintenance | Remaining Useful Life**
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-- Predicting Remaining Useful Life (RUL) of cutting tools.
-- Monitoring tool conditions such as Healthy, Warning and Critical.
+**AI, Data Science & Development**
+
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-102A43?style=for-the-badge)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+
+**Tools & Platforms**
+
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+### 01. AI-Based Cutting Tool Health Monitoring
+
+**Machine Learning | Predictive Maintenance | RUL Prediction**
+
+- Predicting Remaining Useful Life of cutting tools.
+- Monitoring Healthy, Warning and Critical conditions.
 - Analysing machine sensor and operational features.
-- Exploring predictive maintenance for manufacturing systems.
+- Exploring predictive maintenance for manufacturing.
 
-### 🔹 02. Real-Time Emotion Detection
+### 02. Real-Time Emotion Detection
 
 **Python | Computer Vision | Deep Learning**
 
 - Detecting facial emotions through a camera.
 - Processing facial expressions using computer vision.
-- Building a real-time emotion recognition application.
+- Developing a real-time emotion recognition application.
 
-### 🔹 03. Lumina Smart Library Platform
+### 03. Lumina Smart Library Platform
 
 **Python | Flask | PostgreSQL | Docker | Kubernetes | Jenkins**
 
-- Developing a smart library management platform.
-- Working with database integration and backend development.
-- Exploring containerization, deployment and CI/CD.
+- Smart library management platform.
+- Database integration and backend development.
+- Containerization, deployment and CI/CD.
 
-🔗 [Explore Lumina Smart Library](https://github.com/siddhidivate14-ship-it/lumina-smart-library-platform)
+[Explore Lumina Smart Library →](https://github.com/siddhidivate14-ship-it/lumina-smart-library-platform)
 
-### 🔹 04. Study Buddy
+### 04. Study Buddy
 
 **PHP | MySQL | Web Development**
 
 - Collaborative student learning platform.
-- Learning resources, notes and formula sharing.
-- Designed to make learning more accessible and organized.
+- Notes, formulas and learning resources.
+- Designed to make learning more accessible.
 
 ---
 
-## 📊 GITHUB ANALYTICS
+## 📊 GitHub Analytics
 
-\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=siddhidivate14-ship-it&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=36BCF7](https://github-readme-stats.vercel.app/api?username=siddhidivate14-ship-it\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=36BCF7\&icon_color=36BCF7)" alt="GitHub statistics" />   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=siddhidivate14-ship-it&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7](https://github-readme-stats.vercel.app/api/top-langs/?username=siddhidivate14-ship-it\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=36BCF7)" alt="Top languages" /> \</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=siddhidivate14-ship-it&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=36BCF7)
 
-\<p align="center">   \<img width="75%" src="[https://streak-stats.demolab.com?user=siddhidivate14-ship-it&theme=tokyonight&hide_border=true&background=0D1117&ring=36BCF7&fire=36BCF7&currStreakLabel=36BCF7](https://streak-stats.demolab.com?user=siddhidivate14-ship-it\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=36BCF7\&fire=36BCF7\&currStreakLabel=36BCF7)" alt="GitHub contribution streak" /> \</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=siddhidivate14-ship-it&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7)
 
----
-
-## 🐍 MY CONTRIBUTION SNAKE
-
-\<p align="center">   \<img src="[https://raw.githubusercontent.com/siddhidivate14-ship-it/siddhidivate14-ship-it/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/siddhidivate14-ship-it/siddhidivate14-ship-it/output/github-contribution-grid-snake-dark.svg)" alt="Animated contribution snake" /> \</p>
+![GitHub Streak](https://streak-stats.demolab.com?user=siddhidivate14-ship-it&theme=tokyonight&hide_border=true&background=0D1117&ring=36BCF7&fire=36BCF7&currStreakLabel=36BCF7)
 
 ---
 
-## 🏆 ACHIEVEMENTS & CERTIFICATIONS
+## 🐍 Contribution Snake
 
-### Certifications
+![Contribution Snake](https://raw.githubusercontent.com/siddhidivate14-ship-it/siddhidivate14-ship-it/output/github-contribution-grid-snake-dark.svg)
+
+---
+
+## 🏆 Certifications
 
 - 🏅 IBM – Introduction to Programming Using Python
 - 🏅 IBM – Data Visualization
 
-### Developer Activities
+## 🎯 Currently Learning
 
-- 💻 Technical community participation.
-- 🚀 Building practical AI and software projects.
-- 🌱 Continuously learning new technologies.
-
----
-
-## 🎯 CURRENT FOCUS
-
-```text
-[████████░░] Python & DSA
-[███████░░░] Machine Learning
-[███████░░░] Data Science
-[██████░░░░] Deep Learning
-[██████░░░░] Problem Solving
-```
-
-*Personal learning progress indicators, not measured proficiency scores.*
+- Python and Data Structures & Algorithms
+- Machine Learning
+- Deep Learning
+- Data Science
+- Problem Solving
 
 ---
 
-## 🤝 LET'S CONNECT!
+## 🤝 Let's Connect!
 
-\<p align="center">   \<a href="[https://github.com/siddhidivate14-ship-it](https://github.com/siddhidivate14-ship-it)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/siddhi-divate-144405375/](https://www.linkedin.com/in/siddhi-divate-144405375/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto\:YOUR_EMAIL">     \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/siddhidivate14-ship-it)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/siddhi-divate-144405375/)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail)](mailto:YOUR_EMAIL)
 
-\<p align="center">   💬 Open to learning, collaboration, AI/ML projects and internship opportunities. \</p>
+💬 Open to learning, collaboration, AI/ML projects and internship opportunities.
 
 ---
 
-\<h3 align="center">💙 THINK • CODE • INNOVATE • REPEAT\</h3>
+### 💙 THINK • CODE • INNOVATE • REPEAT
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Thanks+for+visiting+my+profile!;Let](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=17\&duration=3000\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=500\&lines=Thanks+for+visiting+my+profile!;Let)'s+build+something+amazing!" alt="Thank you animation" /> \</p>
+![Thank You](https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Thanks+for+visiting+my+profile!;Let's+build+something+amazing!)
 
-\<p align="center">   ⭐ If you like my work, consider exploring my repositories and leaving a star! \</p>
+⭐ If you like my work, explore my repositories and leave a star!
